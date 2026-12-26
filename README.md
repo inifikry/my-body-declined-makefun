@@ -1,6 +1,6 @@
-[![make.fun](https://img.shields.io/badge/make.fun-u--anhtan7d123--the--funniest--one--line--excuse--for--being--873eee35-blue)](https://make.fun/c/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
-[![rank](https://img.shields.io/badge/rank-not%20yet%20ranked-lightgrey)](https://make.fun/c/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
-[![reward](https://img.shields.io/badge/reward-%242.03-inifikry-blue)](https://github.com/inifikry/my-body-declined-makefun)
+[![make.fun · u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/inifikry/my-body-declined-makefun/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/inifikry/my-body-declined-makefun/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
 
 # My Body Declined the Invite
 
